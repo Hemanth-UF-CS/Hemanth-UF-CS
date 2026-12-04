@@ -1,5 +1,7 @@
 # Hemanth Reddy
 
+![Profile views](https://komarev.com/ghpvc/?username=Hemanth-UF-CS&label=Profile%20views&color=0e75b6&style=flat)
+
 Software engineer at the University of Florida, working on data pipelines and ML systems. M.S. in Computer Science, University of Florida.
 
 I build backend, ML-serving and security systems, and I measure them: every number below comes from a benchmark or eval in the linked repo that you can rerun.
